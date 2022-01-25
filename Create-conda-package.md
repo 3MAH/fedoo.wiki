@@ -25,7 +25,7 @@ You must login with your Anaconda login if you have access permissions to the se
 
 To upload the package on the set3mah channel, you must copy the package file path to paste it in the anaconda upload command :
 
-`anaconda upload ~/anaconda/conda-bld/noarch/fedoo-1.0.0-py_0.tar.bz2
+`anaconda upload ~/anaconda/conda-bld/noarch/fedoo-1.0.0-py_0.tar.bz2`
 
 If a package with this name already exists, you can replace it with the --force option :
 
